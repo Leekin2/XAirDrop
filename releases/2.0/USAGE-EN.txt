@@ -1,0 +1,19 @@
+XAirDrop 2.0 (code200)
+
+Install through KernelSU or SukiSU and reboot normally. Enable Wi-Fi and Bluetooth.
+Open Mi Share's Apple-device receive screen (or tap the module Action button) and
+accept the incoming request. Close the screen normally and verify Wi-Fi stays connected.
+
+Supported devices: Xiaomi 15 series — Xiaomi 15 (dada) and Xiaomi 15 Ultra (xuanyuan)
+on HyperOS 4 with kernel 6.6.118-android15-8-gf72a02f47f4b-abogki551678766-4k.
+Keep original Xiaomi Share (Mi Share) installed; no LSPosed/Xposed required.
+
+Live boot, API10 Wonder 1.6.5 + REO RX + MCC binding, xos_bridge probe, and a 5s RF
+runtime test passed on Xiaomi 15 Ultra (OS4.0.5.0.XOACNXM). Real iPhone discovery,
+bidirectional transfer, transfer speed, and physical Xiaomi 15 (dada) testing remain
+unverified. IPA offload remains disabled in this build.
+
+If you encounter a problem, disable the module and reboot.
+Logs: /data/adb/modules/xairdrop/state/controller.log
+
+Release notes: https://github.com/Leekin2/XAirDrop/releases/tag/v2.0

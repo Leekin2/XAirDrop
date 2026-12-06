@@ -1,0 +1,7 @@
+XAirDrop 2.0 / code200
+KernelSU/SukiSU üzerinden ZIP'i yükleyip normal yeniden başlatın. Wi-Fi ve Bluetooth açık olmalı. Mi Share > Apple aygıtlarından alma ekranını açın (veya KernelSU içinden modülün Eylem düğmesine basın) ve gelen isteği kabul edin. Ekranı normal kapatınca Wi-Fi bağlantısını kontrol edin.
+Desteklenen cihazlar: Xiaomi 15 serisi — Xiaomi 15 (dada) ve Xiaomi 15 Ultra (xuanyuan), HyperOS 4 ve 6.6.118-android15-8-gf72a02f47f4b-abogki551678766-4k çekirdeği. Orijinal Mi Share kullanılır; LSPosed/Xposed gerekmez.
+Yerel Wonder 1.6.5 (API10) + REO RX + MCC + minstrel_ht mac80211 + yerel C++ xos_bridge/injectrc/fw_select mimarisine geçildi. Xiaomi 15 Ultra (OS4.0.5.0.XOACNXM) üzerinde temiz açılış, API10 bağlanması, xos_bridge probe ve 5 saniyelik canlı RF oturum testi doğrulandı.
+Gerçek iPhone keşfi, iki yönlü dosya aktarımı, aktarım hızı ve fiziksel Xiaomi 15 (dada) testi henüz doğrulanmadı. Bu derlemede IPA kapalıdır.
+Sorun yaşarsanız modülü devre dışı bırakıp yeniden başlatın. Günlükler: /data/adb/modules/xairdrop/state/controller.log
+Tam değişiklikler: https://github.com/Leekin2/XAirDrop/releases/tag/v2.0
