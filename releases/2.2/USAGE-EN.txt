@@ -1,0 +1,25 @@
+XAirDrop 2.2 (code220)
+
+Install XAirDrop-2.2.zip through KernelSU or SukiSU and reboot normally. Enable Wi-Fi
+and Bluetooth. Open Mi Share's Apple-device receive screen (or tap the module Action
+button to check live status and open it directly) and accept incoming requests. Close
+the screen normally and verify Wi-Fi stays connected.
+
+Supported devices: Xiaomi 15 series — Xiaomi 15 (dada) and Xiaomi 15 Ultra (xuanyuan)
+on HyperOS 4 with kernel 6.6.118-android15-8-gf72a02f47f4b-abogki551678766-4k.
+Keep original Xiaomi Share (Mi Share) installed; no LSPosed/Xposed required.
+
+Key upgrades since v2.0: open-source OWL-based xos_engine built into xos_bridge (no
+libxos.so/libev.so), Peer AST TX routing (MiAirDrop 2026.12.13.1), dp_rx_buffer_size=4096
+INI generation, TX A-MSDU + VHT MCS 9, fixed ksu_preinit exec syntax, and hardened boot
+and 8-stage rollback recovery.
+
+Live v2.2 boot (preinit, fw 200c002e, API10, wonder_ast_override=Y, dp_rx_buffer_size=4096,
+xairdrop_xos running) and 22h+ uptime verified on Xiaomi 15 Ultra (OS4.0.5.0.XOACNXM).
+Real iPhone/Mac throughput with v2.2's new Peer AST path and physical Xiaomi 15 (dada)
+testing remain unverified. IPA offload remains disabled in this build.
+
+If you encounter a problem, disable the module and reboot.
+Logs: /data/adb/modules/xairdrop/state/controller.log and post-fs-data.log
+
+Release notes: https://github.com/Leekin2/XAirDrop/releases/tag/v2.2

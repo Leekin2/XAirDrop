@@ -1,0 +1,7 @@
+XAirDrop 2.2 / code220
+KernelSU/SukiSU üzerinden XAirDrop-2.2.zip dosyasını yükleyip normal yeniden başlatın. Wi-Fi ve Bluetooth açık olmalı. Mi Share > Apple aygıtlarından alma ekranını açın (veya KernelSU içinden modülün Eylem düğmesine basarak canlı durumu görüp ekranı açın) ve gelen isteği kabul edin. Ekranı normal kapatınca Wi-Fi bağlantısını kontrol edin.
+Desteklenen cihazlar: Xiaomi 15 serisi — Xiaomi 15 (dada) ve Xiaomi 15 Ultra (xuanyuan), HyperOS 4 ve 6.6.118-android15-8-gf72a02f47f4b-abogki551678766-4k çekirdeği. Orijinal Mi Share korunur; LSPosed/Xposed gerekmez.
+v2.0'dan bu yana yenilikler: kapalı libxos.so/libev.so kaldırıldı, açık kaynak OWL tabanlı xos_engine xos_bridge içine gömüldü; MiAirDrop 2026.12.13.1 Peer AST TX yönlendirmesi (wonder_ast_override=Y), dp_rx_buffer_size=4096 INI desteği, TX A-MSDU + VHT MCS9, ksu_preinit exec düzeltmesi ve 8 aşamalı güvenli geri alma eklendi.
+Xiaomi 15 Ultra (OS4.0.5.0.XOACNXM) üzerinde temiz v2.2 açılışı (preinit, fw 200c002e, bound_api=10, wonder_ast_override=Y, dp_rx_buffer_size=4096, xairdrop_xos) ve 22+ saat kesintisiz kararlılık doğrulandı. v2.2 Peer AST yoluyla gerçek iPhone/Mac aktarım hızı ve fiziksel Xiaomi 15 (dada) testi henüz doğrulanmadı. Bu derlemede IPA kapalıdır.
+Sorun yaşarsanız modülü devre dışı bırakıp yeniden başlatın. Günlükler: /data/adb/modules/xairdrop/state/controller.log ve post-fs-data.log
+Tam değişiklikler: https://github.com/Leekin2/XAirDrop/releases/tag/v2.2
