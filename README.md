@@ -4,11 +4,11 @@ Apple-device sharing through Xiaomi Share on the Xiaomi 15 series (Xiaomi 15 and
 
 **[Download XAirDrop 2.2 (code220)](https://github.com/Leekin2/XAirDrop/releases/tag/v2.2)**
 
-Supported devices are **Xiaomi 15 (`dada`)** and **Xiaomi 15 Ultra (`xuanyuan`)** on HyperOS 4 with kernel `6.6.118-android15-8-gf72a02f47f4b-abogki551678766-4k` (verified on Xiaomi 15 Ultra `OS4.0.5.0.XOACNXM`). Both devices share the same SM8750 platform, kernel ABI, and `qca_cld3_peach_v2` WLAN stack.
+Supported devices are **Xiaomi 15 (`dada`)** and **Xiaomi 15 Ultra (`xuanyuan`)** on HyperOS 4 with kernel `6.6.118-android15-8-gf72a02f47f4b-abogki551678766-4k` (verified on Xiaomi 15 Ultra `OS4.0.5.0.XOACNXM`).
 
-Version 2.2 ports [wxxsfxyzm/MiAirDrop](https://github.com/wxxsfxyzm/MiAirDrop) up through `2026.12.13.1` (`878154c`): built-in open-source OWL-based `xos_engine` (removing `libxos.so` and `libev.so`), Peer AST TX routing (`wonder_ast_override=Y`), 4096-byte WLAN RX buffers (`dp_rx_buffer_size=4096`), TX A-MSDU + VHT MCS 9, bundled `minstrel_ht` `mac80211.ko`, fixed `ksu_preinit` firmware selection, and hardened 8-stage automatic rollback on failure. The download is about 9.84 MiB.
+Version 2.2 integrates [wxxsfxyzm/MiAirDrop](https://github.com/wxxsfxyzm/MiAirDrop) up to `2026.12.13.1`: a built-in open-source AWDL engine (`xos_engine`, removing `libxos.so` and `libev.so`), peer AST TX routing, 4096-byte WLAN RX buffers, TX A-MSDU + VHT MCS 9, fixed KernelSU/SukiSU `preinit`, and automatic stock rollback on failure (~9.84 MiB).
 
-**Status:** Clean `ksu_preinit` + live `v2.2` boot (`bound_api=10`, `wonder_ast_override=Y`, `dp_rx_buffer_size=4096`, `xairdrop_xos=running`), 22h+ uptime, and independent A-to-Z kernel/ABI/KCFI/userspace/script audits passed on Xiaomi 15 Ultra (`OS4.0.5.0.XOACNXM`). Real iPhone/Mac throughput with `v2.2`'s Peer AST path and physical Xiaomi 15 (`dada`) testing remain unverified. IPA offload remains disabled in this build.
+**Status:** Clean `preinit` boot, API10 binding, 4096-byte RX buffers, peer AST routing active, and 22h+ uptime verified on Xiaomi 15 Ultra (`OS4.0.5.0.XOACNXM`). Live iPhone/Mac speed with `v2.2`'s peer-routing path and physical Xiaomi 15 (`dada`) testing remain unverified. IPA offload remains disabled.
 
 ## Usage
 
@@ -23,4 +23,4 @@ Version 2.2 ports [wxxsfxyzm/MiAirDrop](https://github.com/wxxsfxyzm/MiAirDrop) 
 
 [@emcleek](https://t.me/emcleek) · [XApps for HyperOS](https://t.me/Xgooogle) · [HyperVoltron](https://t.me/HyperVoltron)
 
-Credits include [wxxsfxyzm/MiAirDrop](https://github.com/wxxsfxyzm/MiAirDrop), [seemoo-lab/owl](https://github.com/seemoo-lab/owl), [5ec1cff/injectrc](https://github.com/5ec1cff/injectrc), Qualcomm CLO WLAN, Google Wonder 3.6.5, [Weverses/OPAirDrop](https://github.com/Weverses/OPAirDrop), and Xiaomi components.
+Credits: [wxxsfxyzm/MiAirDrop](https://github.com/wxxsfxyzm/MiAirDrop), [seemoo-lab/owl](https://github.com/seemoo-lab/owl), [5ec1cff/injectrc](https://github.com/5ec1cff/injectrc), Qualcomm CLO WLAN, Google Wonder 3.6.5, [Weverses/OPAirDrop](https://github.com/Weverses/OPAirDrop), and Xiaomi components.
